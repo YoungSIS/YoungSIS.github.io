@@ -27,6 +27,7 @@ class Sidebar extends HTMLElement {
                                 <li><a href="past_officers.html">Past officers</a></li>
                             </ul>
                         </li>
+                        <li><a href="elections2026.html">Elections 2026</a></li>
                         <li><a href="newsletters.html">Newsletters</a></li>
                         <li><a href="ysis_awards.html">Y-SIS awards</a></li>
                         <li><a href="tell_me_y.html">Tell me y-SIS</a></li>
