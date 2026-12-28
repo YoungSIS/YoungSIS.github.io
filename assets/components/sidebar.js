@@ -14,22 +14,22 @@ class Sidebar extends HTMLElement {
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li>
-                            <span class="opener">Events</span>
-                            <ul>
-                                <li><a href="upcoming_events.html">Upcoming events</a></li>
-                                <li><a href="past_events.html">Past events</a></li>
-                            </ul>
-                        </li>
-                        <li>
                             <span class="opener">Board</span>
                             <ul>
                                 <li><a href="officers.html">Current officers</a></li>
                                 <li><a href="past_officers.html">Past officers</a></li>
                             </ul>
                         </li>
+                        <li>
+                            <span class="opener">Initiatives</span>
+                            <ul>
+                                <li><a href="statalk.html">StaTalk</a></li>
+                                <li><a href="sus.html">SUS</a></li>
+                                <li><a href="ysis_awards.html">Y-SIS awards</a></li>
+                                <li><a href="conferences.html">Conferences &amp; Events</a></li>
+                            </ul>
+                        </li>
                         <li><a href="newsletters.html">Newsletters</a></li>
-                        <li><a href="ysis_awards.html">Y-SIS awards</a></li>
-                        <li><a href="tell_me_y.html">Tell me y-SIS</a></li>
                         <li><a href="phd_list.html">PhD programmes in statistics</a></li>
                         <li><a href="registration.html">Join us</a></li>
                         <li>
