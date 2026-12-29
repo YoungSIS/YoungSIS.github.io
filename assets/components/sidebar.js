@@ -14,14 +14,14 @@ class Sidebar extends HTMLElement {
                     <ul>
                         <li><a href="index.html">Home</a></li>
                         <li>
-                            <span class="opener">Board</span>
+                            <a href="#" class="opener">Board</a>
                             <ul>
                                 <li><a href="officers.html">Current officers</a></li>
                                 <li><a href="past_officers.html">Past officers</a></li>
                             </ul>
                         </li>
                         <li>
-                            <span class="opener">Initiatives</span>
+                            <a href="#" class="opener">Initiatives</a>
                             <ul>
                                 <li><a href="statalk.html">StaTalk</a></li>
                                 <li><a href="sus.html">SUS</a></li>
@@ -33,7 +33,7 @@ class Sidebar extends HTMLElement {
                         <li><a href="phd_list.html">PhD programmes in statistics</a></li>
                         <li><a href="registration.html">Join us</a></li>
                         <li>
-                            <span class="opener">Regulations</span>
+                            <a href="#" class="opener">Regulations</a>
                             <ul>
                                 <li><a href="regulation_it.html">Regolamento (Italiano)</a></li>
                                 <li><a href="regulation_eng.html">Regulation (English)</a></li>
